@@ -35,7 +35,13 @@ Huge intelligence leak.
 https://www.mstdn.ca/@notadog 
 Dec 19 / 2026
 <BR><BR>
+https://drive.google.com/file/d/1SNIqnJBnWFI9IJbphJLgywZULNtwU7ey/view?usp=sharing
 
+Dec 25th / 2026 Fentanyl Intelligence Leak.
+https://mstdn.ca/@notadog 
+
+Merry Chrysler.  
+<br><br>
 https://drive.google.com/file/d/1mbGwEnAm6MaUIiErbZQ5hvXvE8-aQbft/view?usp=sharing - Comrade Nate Borf - mas.to<br>
 https://drive.google.com/file/d/1sho53SASUZEUfL7n_1clfgvw1og4T-iz/view?usp=sharing - NathanLKoch - mastodon.online<br>
 https://drive.google.com/file/d/1vunvlPPjUjzR0FgzhhqCb-2K2gY7_ykf/view?usp=sharing - ESnowden NLK - mas.to
