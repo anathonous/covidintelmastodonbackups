@@ -42,6 +42,10 @@ https://mstdn.ca/@notadog
 
 Merry Chrysler.  
 <br><br>
+CUBA DARVO PSYOP - ITALIANS (Post Fent Leak)<br>
+https://drive.google.com/file/d/1RZUvN6Ppb8q9BIeMOBz8oqHNtGYKbzol/view?usp=sharing https://fedi.absturztau.be/users/nathanlkoch cubaleak<br>
+https://drive.google.com/file/d/1Ks3Xk_L5k2kL6Tp75z2fEJ5tRghoxpqP/view?usp=sharing CUBA LEAK BACKUP mastodon.cloud/@undefeated
+<br><br>
 https://drive.google.com/file/d/1mbGwEnAm6MaUIiErbZQ5hvXvE8-aQbft/view?usp=sharing - Comrade Nate Borf - mas.to<br>
 https://drive.google.com/file/d/1sho53SASUZEUfL7n_1clfgvw1og4T-iz/view?usp=sharing - NathanLKoch - mastodon.online<br>
 https://drive.google.com/file/d/1vunvlPPjUjzR0FgzhhqCb-2K2gY7_ykf/view?usp=sharing - ESnowden NLK - mas.to
