@@ -42,7 +42,7 @@ https://mstdn.ca/@notadog
 
 Merry Chrysler.  
 <br><br>
-CUBA DARVO PSYOP - ITALIANS (Post Fent Leak)<br>
+CUBA DARVO PSYOP - ITALIANS (Post Fent Leak) December 30th 2026<br>
 https://drive.google.com/file/d/1RZUvN6Ppb8q9BIeMOBz8oqHNtGYKbzol/view?usp=sharing https://fedi.absturztau.be/users/nathanlkoch cubaleak<br>
 https://drive.google.com/file/d/1Ks3Xk_L5k2kL6Tp75z2fEJ5tRghoxpqP/view?usp=sharing CUBA LEAK BACKUP mastodon.cloud/@undefeated
 <br><br>
